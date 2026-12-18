@@ -45,6 +45,7 @@ repasogeneral/
 ├── src/
 │   └── main.cpp
 └── capturas/
+    ├── ejecucion_repasogeneral.png
     ├── traza_memoria.png
     └── traza_memoria_2.png
 ```
