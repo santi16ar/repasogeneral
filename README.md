@@ -42,7 +42,10 @@ repasogeneral/
 │   └── manuales/
 │       ├── manual_programador_v1.0.0.pdf
 │       └── manual_usuario_v1.0.0.pdf
-└── src/
-    └── main.cpp
+├── src/
+│   └── main.cpp
+└── capturas/
+    ├── traza_memoria.png
+    └── traza_memoria_2.png
 ```
 
